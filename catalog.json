@@ -16,7 +16,12 @@
     { "brand": "Honda", "name": "ADV", "code": "ADV160AS TH", "price": 120000 },
 
     { "brand": "Yamaha", "name": "Grand Filano Key", "code": "BJK5", "price": 74300 },
-    { "brand": "Yamaha", "name": "Grand Filano RMT", "code": "BJKA", "price": 79500 }
+    { "brand": "Yamaha", "name": "Grand Filano RMT", "code": "BJKA", "price": 79500 },
+
+    { "brand": "EM", "name": "Legend Pro", "code": "-", "price": 32900 },
+    { "brand": "EM", "name": "Arena", "code": "-", "price": 38500 },
+    { "brand": "EM", "name": "Milano", "code": "-", "price": 42900 },
+    { "brand": "EM", "name": "Owen Long Range", "code": "-", "price": 70200 }
   ],
   "updatedAt": "2025-08-26T12:30:00Z"
 }
